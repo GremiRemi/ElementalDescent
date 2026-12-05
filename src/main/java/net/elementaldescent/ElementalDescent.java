@@ -1,6 +1,7 @@
 package net.elementaldescent;
 
 import net.elementaldescent.block.ElementalDescentBlocks;
+import net.elementaldescent.entity.ElementalDescentEntities;
 import net.elementaldescent.item.ElementalDescentItems;
 import net.elementaldescent.item.item_groups.ElementalDescentItemGroups;
 import net.fabricmc.api.ModInitializer;
@@ -20,6 +21,7 @@ public class ElementalDescent implements ModInitializer {
 		ElementalDescentItems.registerElementalDescentItems();
 		ElementalDescentBlocks.registerElementalDescentBlocks();
 		ElementalDescentItemGroups.registerElementalDescentItemGroups();
+		ElementalDescentEntities.registerElementalDescentEntities();
 
 		LOGGER.info("Hello Fabric world!");
 	}
