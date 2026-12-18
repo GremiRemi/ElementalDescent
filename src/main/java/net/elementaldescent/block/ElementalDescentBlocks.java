@@ -41,6 +41,7 @@ public class ElementalDescentBlocks {
         EndBlocks.registerBlocks();
         FirBlocks.registerBlocks();
         OreBlocks.registerBlocks();
+        MountEggBlocks.registerBlocks();
         RedwoodBlocks.registerBlocks();
         SculkBlocks.registerBlocks();
         SculkstoneBlocks.registerBlocks();

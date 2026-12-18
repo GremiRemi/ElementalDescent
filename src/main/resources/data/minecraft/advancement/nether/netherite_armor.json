@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "netherite_set": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "netherite_set"
+    ]
+  ]
+}

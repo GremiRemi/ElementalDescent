@@ -41,5 +41,31 @@ public class DeepslateBlocks {
                     .sound(SoundType.DEEPSLATE))
     );
 
+    public static final Block FIRE_INFUSED_DEEPSLATE = registerBlock(
+            "fire_infused_deepslate", properties -> new Block(properties
+                    .sound(SoundType.DEEPSLATE))
+    );
+
+    public static final Block WATER_INFUSED_DEEPSLATE = registerBlock(
+            "water_infused_deepslate", properties -> new Block(properties
+                    .sound(SoundType.DEEPSLATE))
+    );
+
+    public static final Block EARTH_INFUSED_DEEPSLATE = registerBlock(
+            "earth_infused_deepslate", properties -> new Block(properties
+                    .sound(SoundType.DEEPSLATE))
+    );
+
+    public static final Block AIR_INFUSED_DEEPSLATE = registerBlock(
+            "air_infused_deepslate", properties -> new Block(properties
+                    .sound(SoundType.DEEPSLATE))
+    );
+
+    public static final Block LIGHTNING_INFUSED_DEEPSLATE = registerBlock(
+            "lightning_infused_deepslate", properties -> new Block(properties
+                    .sound(SoundType.DEEPSLATE))
+    );
+
+
     public static void registerBlocks() {}
 }

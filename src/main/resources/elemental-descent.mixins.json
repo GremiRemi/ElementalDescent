@@ -5,7 +5,28 @@
 	"mixins": [
 		"EndCityStructureAccessor",
 		"EndCityStructureMixin",
-		"StructureAccessor"
+		"StructureAccessor",
+		"NameTagMixin",
+		"MobTagMixin",
+		"InventoryMenuMixin",
+		"RangedAttributeAccessor",
+		"PlayerRollPoseMixin",
+		"AbstractArrowAccessor",
+		"BlockItemPlaceMixin",
+		"ExplosionClaimMixin",
+		"PistonClaimMixin",
+		"FluidClaimMixin",
+		"FireClaimMixin",
+		"EndermanTakeClaimMixin",
+		"EndermanLeaveClaimMixin",
+		"AttachedEntityClaimMixin"
+	],
+	"client": [
+		"InventoryScreenMixin",
+		"AvatarRendererMixin",
+		"AvatarRenderStateMixin",
+		"AvatarRendererHandMixin"
+
 	],
 	"injectors": {
 		"defaultRequire": 1

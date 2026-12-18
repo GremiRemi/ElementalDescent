@@ -26,7 +26,6 @@ public class EndItemGroup {
                 output.accept(EndItems.ENDERITE_CHESTPLATE);
                 output.accept(EndItems.ENDERITE_LEGGINGS);
                 output.accept(EndItems.ENDERITE_BOOTS);
-                output.accept(EndItems.ENDERITE_GLOVES);
                 output.accept(EndItems.ENDERITE_SWORD);
                 output.accept(EndItems.ENDERITE_PICKAXE);
                 output.accept(EndItems.ENDERITE_AXE);
@@ -35,6 +34,12 @@ public class EndItemGroup {
                 output.accept(EndItems.ENDERITE_HORSE_ARMOR);
                 output.accept(EndItems.ENDERITE_NAUTILUS_ARMOR);
                 output.accept(EndItems.ENDERITE_SMITHING_TEMPLATE);
+
+                output.accept(EndBlocks.PACKED_ENDSTONE);
+                output.accept(EndBlocks.PACKED_ENDSTONE_BRICKS);
+                output.accept(EndBlocks.POLISHED_PACKED_ENDSTONE);
+                output.accept(EndBlocks.PACKED_ENDSTONE_TILES);
+                output.accept(EndBlocks.PACKED_ENDSTONE_PILLAR);
             }).build();
 
     public static void registerItemGroup() {

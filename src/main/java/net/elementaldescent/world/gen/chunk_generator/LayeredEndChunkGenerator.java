@@ -2,7 +2,11 @@ package net.elementaldescent.world.gen.chunk_generator;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
+import net.elementaldescent.ElementalDescent;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.WorldGenRegion;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.ChunkPos;
@@ -311,5 +315,13 @@ public class LayeredEndChunkGenerator extends ChunkGenerator {
     @Override
     public void addDebugScreenInfo(List<String> list, RandomState randomState, BlockPos blockPos) {
 
+    }
+
+    public static void registerGenerator() {
+        Registry.register(
+                BuiltInRegistries.CHUNK_GENERATOR,
+                Identifier.fromNamespaceAndPath(ElementalDescent.MOD_ID, "layered_end"),
+                CODEC
+        );
     }
 }

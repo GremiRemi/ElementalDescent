@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "diamond_set": {
+      "trigger": "minecraft:impossible"
+    },
+    "requirements": [
+      [
+        "diamond_set"
+      ]
+    ]
+  }
+}

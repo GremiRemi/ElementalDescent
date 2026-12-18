@@ -1,10 +1,7 @@
 package net.elementaldescent.item;
 
 import net.elementaldescent.ElementalDescent;
-import net.elementaldescent.item.custom_items.CustomWeapons;
-import net.elementaldescent.item.custom_items.EndItems;
-import net.elementaldescent.item.custom_items.EnderEyes;
-import net.elementaldescent.item.custom_items.SilverItems;
+import net.elementaldescent.item.custom_items.*;
 import net.elementaldescent.item.custom_items.elemental_items.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -38,6 +35,8 @@ public class ElementalDescentItems{
         CustomWeapons.registerItems();
         EnderEyes.registerItems();
         EndItems.registerItems();
+        Runestones.registerItems();
+        ShieldItems.registerItems();
         SilverItems.registerItems();
     }
 }

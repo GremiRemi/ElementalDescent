@@ -19,6 +19,7 @@
 			"net.elementaldescent.ElementalDescent"
 		],
 		"client": [
+			"net.elementaldescent.ElementalDescentClient",
 			"net.elementaldescent.client.ElementalDescentClient"
 		],
 		"fabric-datagen": [

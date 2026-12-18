@@ -1,5 +1,6 @@
 package net.elementaldescent.item.custom_items;
 
+import net.elementaldescent.item.item_classes.glove_item.GloveItem;
 import net.minecraft.world.item.Item;
 
 import static net.elementaldescent.item.ElementalDescentItems.registerItem;
@@ -11,7 +12,6 @@ public class SilverItems {
     public static final Item SILVER_CHESTPLATE = registerItem("silver_chestplate", Item::new);
     public static final Item SILVER_LEGGINGS = registerItem("silver_leggings", Item::new);
     public static final Item SILVER_BOOTS = registerItem("silver_boots", Item::new);
-    public static final Item SILVER_GLOVES = registerItem("silver_gloves", Item::new);
     public static final Item SILVER_SWORD = registerItem("silver_sword", Item::new);
     public static final Item SILVER_PICKAXE = registerItem("silver_pickaxe", Item::new);
     public static final Item SILVER_AXE = registerItem("silver_axe", Item::new);

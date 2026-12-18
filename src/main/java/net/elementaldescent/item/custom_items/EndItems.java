@@ -28,7 +28,6 @@ public class EndItems {
             .humanoidArmor(EnderiteMaterialKey.ENDERITE_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
     public static final Item ENDERITE_BOOTS = registerItem("enderite_boots", properties -> new Item(properties
             .humanoidArmor(EnderiteMaterialKey.ENDERITE_ARMOR_MATERIAL, ArmorType.BOOTS)));
-    public static final Item ENDERITE_GLOVES = registerItem("enderite_gloves", Item::new);
     public static final Item ENDERITE_SCRAP = registerItem("enderite_scrap", Item::new);
     public static final Item ENDERITE_HORSE_ARMOR = registerItem("enderite_horse_armor", properties ->  new Item(properties
             .horseArmor(EnderiteMaterialKey.ENDERITE_ARMOR_MATERIAL)));

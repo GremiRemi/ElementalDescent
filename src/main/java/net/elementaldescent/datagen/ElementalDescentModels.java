@@ -1,7 +1,7 @@
 package net.elementaldescent.datagen;
 
-import net.elementaldescent.block.custom.EndBlocks;
-import net.elementaldescent.block.custom.OreBlocks;
+import net.elementaldescent.block.custom.*;
+import net.elementaldescent.item.custom_items.CustomWeapons;
 import net.elementaldescent.item.custom_items.EndItems;
 import net.elementaldescent.item.custom_items.elemental_items.*;
 import net.fabricmc.fabric.api.client.datagen.v1.provider.FabricModelProvider;
@@ -31,6 +31,48 @@ public class ElementalDescentModels extends FabricModelProvider {
         blockModelGenerator.createTrivialCube(OreBlocks.PURE_TOPAZ_ORE);
         blockModelGenerator.createTrivialCube(OreBlocks.PURE_RUBY_ORE);
         blockModelGenerator.createTrivialCube(OreBlocks.PURE_SAPPHIRE_ORE);
+
+        blockModelGenerator.woodProvider(RedwoodBlocks.REDWOOD_LOG)
+                .log(RedwoodBlocks.REDWOOD_LOG)
+                .wood(RedwoodBlocks.REDWOOD_WOOD);
+        blockModelGenerator.woodProvider(RedwoodBlocks.STRIPPED_REDWOOD_LOG)
+                .log(RedwoodBlocks.STRIPPED_REDWOOD_LOG)
+                .wood(RedwoodBlocks.STRIPPED_REDWOOD_WOOD);
+        blockModelGenerator.family(RedwoodBlocks.REDWOOD_PLANKS)
+                .slab(RedwoodBlocks.REDWOOD_SLAB)
+                .stairs(RedwoodBlocks.REDWOOD_STAIRS)
+                .fence(RedwoodBlocks.REDWOOD_FENCE)
+                .fenceGate(RedwoodBlocks.REDWOOD_FENCE_GATE)
+                .pressurePlate(RedwoodBlocks.REDWOOD_PRESSURE_PLATE)
+                .button(RedwoodBlocks.REDWOOD_BUTTON);
+
+        blockModelGenerator.woodProvider(FirBlocks.FIR_LOG)
+                .log(FirBlocks.FIR_LOG)
+                .wood(FirBlocks.FIR_WOOD);
+        blockModelGenerator.woodProvider(FirBlocks.STRIPPED_FIR_LOG)
+                .log(FirBlocks.STRIPPED_FIR_LOG)
+                .wood(FirBlocks.STRIPPED_FIR_WOOD);
+        blockModelGenerator.family(FirBlocks.FIR_PLANKS)
+                .slab(FirBlocks.FIR_SLAB)
+                .stairs(FirBlocks.FIR_STAIRS)
+                .fence(FirBlocks.FIR_FENCE)
+                .fenceGate(FirBlocks.FIR_FENCE_GATE)
+                .pressurePlate(FirBlocks.FIR_PRESSURE_PLATE)
+                .button(FirBlocks.FIR_BUTTON);
+
+        blockModelGenerator.woodProvider(EchoBlocks.ECHO_LOG)
+                .log(EchoBlocks.ECHO_LOG)
+                .wood(EchoBlocks.ECHO_WOOD);
+        blockModelGenerator.woodProvider(EchoBlocks.STRIPPED_ECHO_LOG)
+                .log(EchoBlocks.STRIPPED_ECHO_LOG)
+                .wood(EchoBlocks.STRIPPED_ECHO_WOOD);
+        blockModelGenerator.family(EchoBlocks.ECHO_PLANKS)
+                .slab(EchoBlocks.ECHO_SLAB)
+                .stairs(EchoBlocks.ECHO_STAIRS)
+                .fence(EchoBlocks.ECHO_FENCE)
+                .fenceGate(EchoBlocks.ECHO_FENCE_GATE)
+                .pressurePlate(EchoBlocks.ECHO_PRESSURE_PLATE)
+                .button(EchoBlocks.ECHO_BUTTON);
     }
 
     @Override
@@ -44,7 +86,6 @@ public class ElementalDescentModels extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_AXE, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_SHOVEL, ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_HOE, ModelTemplates.FLAT_HANDHELD_ITEM);
-
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_HELMET, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_CHESTPLATE, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(EndItems.ENDERITE_LEGGINGS, ModelTemplates.FLAT_ITEM);
@@ -130,5 +171,57 @@ public class ElementalDescentModels extends FabricModelProvider {
         itemModelGenerator.generateFlatItem(PureAmethystItems.PURE_AMETHYST_GLOVES, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(PureAmethystItems.PURE_AMETHYST_LEGGINGS, ModelTemplates.FLAT_ITEM);
         itemModelGenerator.generateFlatItem(PureAmethystItems.PURE_AMETHYST_BOOTS, ModelTemplates.FLAT_ITEM);
+
+        itemModelGenerator.generateTwoLayerDyedItem(CustomWeapons.LEATHER_GLOVES);
+        itemModelGenerator.generateFlatItem(CustomWeapons.CHAIN_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.SILVER_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.PLATINUM_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.COBALT_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.MANGANESE_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.TITANIUM_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.TUNGSTEN_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_GLOVES, ModelTemplates.FLAT_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.ENDERITE_GLOVES, ModelTemplates.FLAT_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_BATTLEAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_BATTLEAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_BATTLEAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_BATTLEAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_BATTLEAXE, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_BATTLE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_BATTLE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_BATTLE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_BATTLE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_BATTLE_HAMMER, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_DAGGERS, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_DAGGERS, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_DAGGERS, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_DAGGERS, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_DAGGERS, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_SCYTHE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_SCYTHE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_SCYTHE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_SCYTHE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_SCYTHE, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_LONGSWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_LONGSWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_LONGSWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_LONGSWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_LONGSWORD, ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModelGenerator.generateFlatItem(CustomWeapons.COPPER_PIKE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.GOLD_PIKE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.IRON_PIKE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.DIAMOND_PIKE, ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModelGenerator.generateFlatItem(CustomWeapons.NETHERITE_PIKE, ModelTemplates.FLAT_HANDHELD_ITEM);
+
     }
 }

@@ -1,6 +1,7 @@
 package net.elementaldescent.item.armor_materials;
 
 import net.elementaldescent.ElementalDescent;
+import net.elementaldescent.tags.ElementalDescentTags;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvents;
@@ -10,9 +11,6 @@ import net.minecraft.world.item.equipment.EquipmentAsset;
 import net.minecraft.world.item.equipment.EquipmentAssets;
 
 import java.util.Map;
-
-import static net.elementaldescent.tags.ElementalDescentTags.Items.repairsSilver;
-
 
 public class SilverMaterialKey {
     public static final int SILVER_BASE_DURABILITY = 15;
@@ -30,7 +28,7 @@ public class SilverMaterialKey {
             SoundEvents.ARMOR_EQUIP_NETHERITE,
             0.0f,
             0.0f,
-            repairsSilver,
+            ElementalDescentTags.Items.SILVER_TOOL_MATERIALS,
             SILVER_ARMOR_MATERIAL_KEY
     );
 }

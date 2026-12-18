@@ -26,8 +26,8 @@ public class SculkBlocks {
             properties -> new Block(properties.sound(SoundType.SCULK_VEIN))
     );
 
-    public static final Block SCULKIFIED_DEEPSLATE = registerBlock(
-            "sculkified_deepslate",
+    public static final Block SCULKIFIED_CHISELED_DEEPSLATE = registerBlock(
+            "sculkified_chiseled_deepslate",
             properties -> new Block(properties.sound(SoundType.STONE))
     );
 
@@ -36,7 +36,7 @@ public class SculkBlocks {
             properties -> new Block(properties.sound(SoundType.STONE))
     );
 
-    public static final Block SCULKIFIED_DEEPSLATE_SLAB = registerBlock(
+    public static final Block SCULKIFIED_ENGRAVED_DEEPSLATE = registerBlock(
             "sculkified_deepslate_slab",
             properties -> new Block(properties.sound(SoundType.STONE))
     );
